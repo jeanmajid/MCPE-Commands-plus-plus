@@ -52,7 +52,7 @@ type CommandDocsString = string;
 type CommandOut = Record<CommandCategory, Record<CommandName, CommandDocsString>>;
 
 const outPutCommands: CommandOut = {};
-let aliasCount = 0;
+let _aliasCount = 0;
 
 const now = performance.now();
 
@@ -138,7 +138,7 @@ ${commandData.permissionLevel}`;
 
     //++commandCount;
     if (commandData.aliases) {
-        aliasCount += commandData.aliases.length;
+        _aliasCount += commandData.aliases.length;
     }
 
     currentOutputCategory[commandKey] = currentOutPutCommand;
