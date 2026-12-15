@@ -18,14 +18,14 @@
         "prepare": "git config core.hooksPath .githooks"
     },
     "dependencies": {
-        "@minecraft/debug-utilities": "1.0.0-beta.1.26.63-stable",
-        "@minecraft/server": "2.12.0-beta.1.26.63-stable",
-        "@minecraft/server-admin": "1.0.0-beta.1.26.63-stable",
-        "@minecraft/server-gametest": "1.0.0-beta.1.26.63-stable",
-        "@minecraft/server-ui": "2.4.0-beta.1.26.63-stable"
+        "@minecraft/debug-utilities": "1.0.0-beta.1.26.66-stable",
+        "@minecraft/server": "2.12.0-beta.1.26.66-stable",
+        "@minecraft/server-admin": "1.0.0-beta.1.26.66-stable",
+        "@minecraft/server-gametest": "1.0.0-beta.1.26.66-stable",
+        "@minecraft/server-ui": "2.4.0-beta.1.26.66-stable"
     },
     "devDependencies": {
-        "@jeanmajid/mcpe-tool": "^1.0.16",
+        "@jeanmajid/mcpe-tool": "^1.0.17",
         "oxfmt": "^0.74.0",
         "oxlint": "^1.89.0",
         "typescript": "^7.0.2"
